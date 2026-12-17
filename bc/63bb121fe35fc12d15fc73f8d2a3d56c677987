@@ -1,0 +1,30 @@
+.gitignore
+  h_037b79adb8d67e 1-21
+LICENSE.txt
+  h_037b79adb8d67e 1-396
+README.md
+  h_037b79adb8d67e 1-223
+configs/model.yaml
+  h_037b79adb8d67e 1-13
+eval.py
+  h_037b79adb8d67e 1-210
+model.py
+  h_037b79adb8d67e 1-72
+prompts/ood_ins_lyrics_style_prompt48.jsonl
+  h_037b79adb8d67e 1-48
+prompts/ood_vocal_lyric_style_prompt32.jsonl
+  h_037b79adb8d67e 1-32
+requirements.txt
+  h_037b79adb8d67e 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc63bb121fe35fc12d15fc73f8d2a3d56c677987",
+  "prompts": {},
+  "humans": {
+    "h_037b79adb8d67e": {
+      "author": "quchen-antgroup <wuxinda.wxd@antgroup.com>"
+    }
+  }
+}
