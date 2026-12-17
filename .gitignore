@@ -1,0 +1,21 @@
+# Checkpoints
+/ckpt/
+ckpt/*.safetensors
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Generated results
+output/
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+
+# Test
+/test/
